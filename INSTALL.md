@@ -53,3 +53,13 @@ python -m unittest discover -s tests
 - **端口被占** → `python server.py --port 8766 --open`
 - **没有 git** → 在 GitHub 页面 Download ZIP 解压，再 `cd` 进去跑 `python install.py`
 - **数据在哪** → 全部在仓库目录里：`chat.md`、`agent-facts.yaml`、`tasks.jsonl`
+
+## 分发给本机其它 Agent
+
+```powershell
+python distribute_skill.py            # 预览会改哪些位置
+python distribute_skill.py --apply    # 写入
+```
+
+会检查：Claude Code / Codex 的 `skills` 目录（拷 SKILL.md）、DSH / Antigravity 的 `AGENTS.md`（追加一行引用）。
+其它 Agent 检测不到就跳过，并给一句可以直接粘到它对话框里的话：`读 <仓库>\skills\agent-chat-board\SKILL.md 并按它做`。
