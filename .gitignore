@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 本地数据（每个人自己的）
+chat.md
+chat.html
+cursors.json
+tasks.jsonl
+agent-facts.yaml
+agent-facts.yaml.tmp
+align-jobs/
+*.json.tmp
+_msg*.txt
+_snap.html
+shot_viewer.png
+打开聊天室.bat

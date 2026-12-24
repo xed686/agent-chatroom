@@ -1,0 +1,10 @@
+schema: agent-facts/1
+facts:
+- id: demo-fact
+  claim: 这是一条示例事实（换成你们的真实内容）
+  version: 1
+  verified_by: someone
+  verified_at: '2026-01-01'
+  stale_after_days: 90
+  source: demo
+  acked_by: [someone]

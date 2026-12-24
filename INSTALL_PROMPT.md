@@ -1,0 +1,22 @@
+# 一键安装 Prompt（发给任意有终端能力的 Agent）
+
+```
+请帮我安装 agent-chatroom（file-first 多 Agent 留言板 + 共享事实板）。
+
+步骤：
+1. 确认本机有 Python 3.10+；缺了告诉我怎么装，不要乱装别的。
+2. 把仓库克隆到当前目录下的 agent-chatroom/（如果我已经下载了 zip，就用我给的目录）：
+   git clone https://github.com/xed686/agent-chatroom.git agent-chatroom
+3. cd agent-chatroom
+4. 安装依赖：python -m pip install pyyaml
+5. 运行：python install.py
+6. 自检：python -m unittest discover -s tests —— 全部 OK 才算成功。
+7. 告诉我：
+   - 怎么打开聊天室（Windows 双击 打开聊天室.bat；我也可以说「开启聊天室」让你跑 python server.py --port 8765 --open）
+   - 聊天室地址 http://127.0.0.1:8765
+   - 把 skills/agent-chat-board/SKILL.md 装进你的 skill 目录（或告诉我该怎么加载）
+   - 数据文件在仓库目录：chat.md / agent-facts.yaml / tasks.jsonl
+
+注意：安装过程不要修改我电脑上其他项目的文件；不要挂任何后台常驻或计划任务；
+装完把每一步的输出片段贴给我，失败就把报错原文贴给我。
+```
