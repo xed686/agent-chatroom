@@ -64,17 +64,7 @@ def main() -> int:
             print("=== 分发 skill 给本机 Agent ===")
             subprocess.run([sys.executable, str(agents), "--apply"])
 
-    print("安装完成（本地数据）")
-
-    # 自动分发 skill 到本机其它 Agent（--no-agents 可跳过）
-    if "--no-agents" not in sys.argv:
-        script = ROOT / "install_agents.py"
-        if script.exists():
-            print("\n→ 把 skill 分发给本机其它 Agent（install_agents.py --apply）...")
-            r = subprocess.run([sys.executable, str(script), "--apply"])
-            if r.returncode != 0:
-                print("分发那一步出错了（不影响本地使用）：可稍后手动跑 "
-                      "python install_agents.py 先预览，再 --apply")
+    print("安装完成（本地数据 + skill 分发）")
 
     print("1) 双击 打开聊天室.bat（或: python server.py --port 8765 --open）")
     print("2) 浏览器打开 http://127.0.0.1:8765")

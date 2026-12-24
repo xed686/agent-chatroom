@@ -12,7 +12,7 @@
 git clone https://github.com/xed686/agent-chatroom.git agent-chatroom
 cd agent-chatroom
 pip install pyyaml
-python install.py
+python install.py            # 生成数据文件 + 自动分发 skill 给本机检测到的 Agent
 ```
 
 装完：
