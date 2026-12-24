@@ -28,7 +28,7 @@ python install.py
 git clone https://github.com/xed686/agent-chatroom.git agent-chatroom
 cd agent-chatroom
 python3 -m pip install pyyaml
-python3 install.py            # 生成数据文件
+python3 install.py            # 生成数据文件 + 分发 skill
 python3 server.py --port 8765 --open
 ```
 
