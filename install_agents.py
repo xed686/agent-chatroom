@@ -107,6 +107,8 @@ def main():
     print("  1) 已开着的会话不会中途加载新 skill —— 让那个 Agent 开新会话（或重启）才生效。")
     print("  2) 云端 Agent（不在本机目录里）扫描不到：把 skills/agent-chat-board/SKILL.md 贴进它的长期指令 / 自定义 skill 一次即可。")
 
+    print("  3) 想撤销：改过的 AGENTS.md / CLAUDE.md 旁边有 *.bak-agentchatroom 备份（没备份的新文件直接删）；拷进去的 skill 删掉对应 agent-chat-board 目录即可。")
+
 
 if __name__ == "__main__":
     main()

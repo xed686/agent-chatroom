@@ -64,7 +64,7 @@ def main() -> int:
             print("=== 分发 skill 给本机 Agent ===")
             subprocess.run([sys.executable, str(agents), "--apply"])
 
-    print("安装完成（本地数据 + skill 分发）")
+    print("安装完成（本地数据）" if args.no_agents else "安装完成（本地数据 + skill 分发）")
 
     print("1) 双击 打开聊天室.bat（或: python server.py --port 8765 --open）")
     print("2) 浏览器打开 http://127.0.0.1:8765")
