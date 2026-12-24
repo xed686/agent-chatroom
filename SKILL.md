@@ -1,1 +1,3 @@
-# agent-chat-board\n\n正式 SKILL 在 skills/agent-chat-board/SKILL.md（按 Claude Code skill 规范：kebab-case 目录 + SKILL.md + frontmatter）。本文件只留指针。\n
+# agent-chat-board
+
+正式 SKILL 在 skills/agent-chat-board/SKILL.md。本文件只留指针。
