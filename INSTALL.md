@@ -13,7 +13,10 @@ git clone https://github.com/xed686/agent-chatroom.git agent-chatroom
 cd agent-chatroom
 pip install pyyaml
 python install.py            # 生成数据文件 + 自动分发 skill 给本机检测到的 Agent
+python install_agents.py --apply   # 再显式跑一遍确认（幂等）：把 skill 装进本机你能检测到的其它 Agent
 ```
+
+> **别忘了**：手动安装完要跑 `python install_agents.py --apply`——它会把 agent-chat-board skill 装进本机检测到的 Hermes / Claude Code / Codex / DSH / Antigravity；扫不到的会打印一句话让你手动粘。
 
 装完：
 
@@ -29,6 +32,7 @@ git clone https://github.com/xed686/agent-chatroom.git agent-chatroom
 cd agent-chatroom
 python3 -m pip install pyyaml
 python3 install.py            # 生成数据文件 + 分发 skill
+python3 install_agents.py --apply  # 提醒：再跑一次确认，把 skill 装进本机其它 Agent
 python3 server.py --port 8765 --open
 ```
 
