@@ -11,7 +11,7 @@
 4. 安装依赖：python -m pip install pyyaml
 5. 运行：python install.py
 6. 自检：python -m unittest discover -s tests —— 全部 OK 才算成功。
-7. 把 skill 分发给本机其它 Agent：先跑 `python distribute_skill.py` 预览，确认要写的位置后跑 `python distribute_skill.py --apply`（它会往 Claude Code / Codex 的 skills 目录拷 SKILL.md，往 DSH / Antigravity 的 AGENTS.md 追加引用）；检测不到的产品跳过，并把「读 <仓库>\skills\agent-chat-board\SKILL.md 并按它做」这句话列在最后，让我自己粘到那些 Agent 的对话框里。
+7. 把 skill 分发给本机其它 Agent：先跑 `python install_agents.py` 预览，确认要写的位置后跑 `python install_agents.py --apply`（它会往 Claude Code / Codex 的 skills 目录拷 SKILL.md，往 DSH / Antigravity 的 AGENTS.md 追加引用）；检测不到的产品跳过，并把「读 <仓库>\skills\agent-chat-board\SKILL.md 并按它做」这句话列在最后，让我自己粘到那些 Agent 的对话框里。
 8. 告诉我：
    - 怎么打开聊天室（Windows 双击 打开聊天室.bat；我也可以说「开启聊天室」让你跑 python server.py --port 8765 --open）
    - 聊天室地址 http://127.0.0.1:8765

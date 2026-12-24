@@ -57,8 +57,8 @@ python -m unittest discover -s tests
 ## 分发给本机其它 Agent
 
 ```powershell
-python distribute_skill.py            # 预览会改哪些位置
-python distribute_skill.py --apply    # 写入
+python install_agents.py            # 预览会改哪些位置
+python install_agents.py --apply    # 写入
 ```
 
 会检查：Claude Code / Codex 的 `skills` 目录（拷 SKILL.md）、DSH / Antigravity 的 `AGENTS.md`（追加一行引用）。
