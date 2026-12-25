@@ -70,7 +70,11 @@ def compute_status(job):
         if f is None:
             missing[fid] = job["participants"]
             continue
-        acked = set(f.get("acked_by") or [])
+        F = load_facts_mod()
+        if hasattr(F, "effective_acked_by"):
+            acked = set(F.effective_acked_by(f))
+        else:
+            acked = set(f.get("acked_by") or [])
         miss = [p for p in job["participants"] if p not in acked]
         if miss:
             missing[fid] = miss

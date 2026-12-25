@@ -9,6 +9,9 @@ cursors.json
 tasks.jsonl
 agent-facts.yaml
 agent-facts.yaml.tmp
+agent-facts.yaml.lock
+*.lock
+inbox/
 align-jobs/
 *.json.tmp
 _msg*.txt
